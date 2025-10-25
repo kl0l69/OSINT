@@ -1,0 +1,5 @@
+{
+  "name": "ARSIENK (アルシンク) - OSINT Aggregator",
+  "description": "An advanced, client-only OSINT aggregation tool. It generates search queries (Google Dorks) for various platforms, fetches data from public APIs, and provides a comprehensive library of Linux commands for security and data analysis tasks. All data is processed and stored locally in your browser.",
+  "requestFramePermissions": []
+}
