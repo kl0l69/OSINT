@@ -1,8 +1,11 @@
+#(アルシンク) - OSINT Aggregator
 
-# (アルシンク) - OSINT Aggregator
+- ARSINEK is an advanced client-side web application designed for Open Source Intelligence (OSINT) collection and analysis.
+Built with a fully client-based architecture, it operates without the need for a backend server, ensuring privacy, security, and high performance.
 
-ARSIENK is an advanced web application specialized in Open Source Intelligence (OSINT) gathering, built as a client-only tool without the need for a backend server. The project aims to provide a secure and effective interface for analysts and researchers to gather publicly available information from various digital platforms.
- - [from here :](https://os1n.netlify.app/)
+ - The platform provides a powerful, intuitive interface for analysts, cybersecurity researchers, and digital investigators to efficiently collect, analyze, and visualize publicly available data from diverse online sources.
+
+- 🔗 Live Demo: os1n.netlify.app
 ## Important Legal and Ethical Notice
 
 This tool is designed **for legitimate educational and research purposes only**.
