@@ -5,7 +5,7 @@ Built with a fully client-based architecture, it operates without the need for a
 
  - The platform provides a powerful, intuitive interface for analysts, cybersecurity researchers, and digital investigators to efficiently collect, analyze, and visualize publicly available data from diverse online sources.
 
-- 🔗 Live Demo: os1n.netlify.app
+- 🔗 Live Demo: [web](https://os1n.netlify.app/)
 ## Important Legal and Ethical Notice
 
 This tool is designed **for legitimate educational and research purposes only**.
